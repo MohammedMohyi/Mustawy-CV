@@ -1,24 +1,29 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Overtime — an office horror game | MUSTAWY CV</title>
-<meta name="description" content="Overtime: a 2D office-simulation that turns into psychological horror. A game by MUSTAWY CV."><link rel="icon" href="../favicon.ico" sizes="any"><link rel="stylesheet" href="css/game.css"></head>
+<meta name="description" content="Overtime: a 2D office-simulation that turns into psychological horror. A game by MUSTAWY CV.">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="stylesheet" href="css/game.css"></head>
 <body>
-<canvas id="c" width="960" height="600"></canvas>
-<a class="back" href="../index.html">← MUSTAWY CV</a>
-<div id="hud"><b id="clock"></b> <span id="day"></span><div id="bar"><i id="san"></i></div><ul id="tasks"></ul></div>
-<div id="prompt" hidden></div><div id="say" hidden></div><div id="fade"></div>
-<section id="desk" hidden>
-  <div class="monitor"><div id="scr"></div></div><div class="stand"></div>
-  <div class="kb"></div><div class="mouse"></div>
-  <button id="phone" title="Phone">☎</button><button id="notes" class="docs">Documents</button>
-  <button id="back">Leave desk (Tab)</button>
-</section>
-<section id="menu" class="ov"><h1>OVERTIME</h1><p>Nine to five. Mostly.</p>
-  <button id="new">New game</button><button id="cont">Continue</button>
-  <label>Sound <input id="vol" type="range" min="0" max="1" step=".1" value=".6"></label>
-  <a class="site" href="../index.html">← Back to the MUSTAWY CV website</a>
-  <small>WASD move · Shift run · E interact · Tab desk/office · Esc pause</small></section>
-<section id="pause" class="ov" hidden><h2>Paused</h2>
-  <button id="resume">Resume</button><button id="save">Save</button><button id="load">Load</button><button id="tomenu">Main menu</button><a class="site" href="../index.html">Back to MUSTAWY CV</a></section>
-<section id="end" class="ov" hidden><h2 id="et"></h2><p id="ep"></p><button id="enext">Continue</button></section>
+<header class="top"><a class="brand" href="../index.html">MUSTAWY <b>CV</b></a><span class="tag">Overtime</span><a class="home" href="../index.html">← Back to website</a></header>
+<main class="stage">
+<div class="frame">
+  <canvas id="c" width="960" height="600"></canvas>
+  <div id="hud"><b id="clock"></b><span id="day"></span><div id="bar"><i id="san"></i></div><ul id="tasks"></ul></div>
+  <button id="prompt" hidden></button><div id="say" hidden></div><div id="hint">WASD / arrows or <b>click</b> to walk · <b>E</b> / <b>Space</b> to interact · <b>Shift</b> to run</div><div id="fade"></div>
+  <section id="desk" hidden>
+    <div class="monitor"><div id="scr"></div></div><div class="stand"></div>
+    <div class="kb"></div><div class="mouse"></div>
+    <button id="phone" title="Phone">☎</button><button id="notes" class="docs">Documents</button>
+    <button id="back">Leave desk (E)</button>
+  </section>
+  <section id="menu" class="ov"><h1>OVERTIME</h1><p>Nine to five. Mostly.</p>
+    <button id="new" class="big">New game</button><button id="cont">Continue</button>
+    <label>Sound <input id="vol" type="range" min="0" max="1" step=".1" value=".6"></label>
+    <a class="site" href="../index.html">← Back to the MUSTAWY CV website</a><small class="warn">Don’t stay late.</small></section>
+  <section id="pause" class="ov" hidden><h2>Paused</h2>
+    <button id="resume" class="big">Resume</button><button id="save">Save</button><button id="load">Load</button><button id="tomenu">Main menu</button></section>
+  <section id="end" class="ov" hidden><h2 id="et"></h2><p id="ep"></p><button id="enext" class="big">Continue</button></section>
+</div>
+<ul class="keys"><li><kbd>W A S D</kbd> move</li><li><kbd>Click</kbd> walk there</li><li><kbd>E</kbd> / <kbd>Space</kbd> interact</li><li><kbd>Shift</kbd> run</li><li><kbd>Esc</kbd> pause</li></ul>
+</main>
 <script type="module" src="js/main.js"></script></body></html>
