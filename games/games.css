@@ -1,0 +1,10 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#e6eaf2;font:15px/1.5 'Inter',system-ui,sans-serif;background:radial-gradient(1100px 600px at 50% -10%,#16295a,#080b16 70%)}
+.top{display:flex;align-items:center;gap:14px;padding:12px 24px;background:#0b1020cc;border-bottom:1px solid #1f2a48}
+.brand{color:#fff;font-weight:800;text-decoration:none}.brand b{color:#0BA047}.tag{color:#7f8db0;border-left:1px solid #2a3558;padding-left:14px}
+.home{margin-left:auto;color:#cfd8ee;text-decoration:none;font-weight:600;padding:7px 14px;border:1px solid #2f3c63;border-radius:999px}.home:hover{background:#17213d}
+.wrap{max-width:980px;margin:0 auto;padding:34px 18px}h1{margin:0 0 6px;font-size:34px}.sub{color:#93a1c4;margin:0 0 26px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{display:block;text-decoration:none;color:inherit;background:#101830;border:1px solid #243158;border-radius:18px;padding:22px;transition:transform .15s,box-shadow .2s}
+a.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px -14px #0BA047}.card h2{margin:10px 0 4px}.card p{margin:0;color:#93a1c4;font-size:14px}.card .ic{font-size:34px}
+.card.soon{opacity:.45}.badge{display:inline-block;margin-top:12px;font-size:12px;font-weight:700;color:#0BA047}

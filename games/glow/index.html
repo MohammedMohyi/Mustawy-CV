@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glow — a daily light puzzle | MUSTAWY CV</title>
+<meta name="description" content="Glow: bend a beam of light with a few mirrors and light every bulb. A new puzzle every day.">
+<link rel="icon" href="../../favicon.ico" sizes="any"><link rel="stylesheet" href="../games.css"><link rel="stylesheet" href="glow.css"></head>
+<body>
+<header class="top"><a class="brand" href="../../index.html">MUSTAWY <b>CV</b></a><a class="tag" href="../" style="text-decoration:none">Games</a><span class="tag">Glow</span><a class="home" href="../../index.html">← Back to website</a></header>
+<main class="wrap glow">
+  <h1>Glow</h1><p class="sub">Tap a tile to place a mirror. Light <b>every bulb</b> with the mirrors you have.</p>
+  <div class="bar"><span id="mode"></span><span>⏱ <b id="time">0:00</b></span><span>Mirrors <b id="mc">0/0</b></span><span>Bulbs <b id="bc">0/0</b></span></div>
+  <div class="boardbox"><canvas id="board"></canvas><div id="toast"></div>
+    <div id="win" hidden><h2>All lit!</h2><div id="stars"></div><p id="res"></p><button id="share">Copy result</button><button id="next">New puzzle</button></div></div>
+  <div class="btns"><button id="hint">Hint</button><button id="reset">Reset</button><button id="daily">Daily</button><button id="practice">Practice</button></div>
+  <p class="how">Tap once for <b>/</b>, twice for <b>\</b>, a third time to remove. Walls stop the light.</p>
+</main>
+<script src="glow.js"></script></body></html>

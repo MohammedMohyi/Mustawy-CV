@@ -16,8 +16,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mohammedmohyi.github.io/Mustawy-CV/game/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
+    <loc>https://mohammedmohyi.github.io/Mustawy-CV/games/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mohammedmohyi.github.io/Mustawy-CV/games/glow/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>
